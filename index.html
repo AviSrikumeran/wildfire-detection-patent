@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Computer Vision and AI Wildfire Detection System — Provisional Patent 63/538,870</title>
+<meta name="description" content="A 2023 high school provisional patent application by Avinash Sri-Kumeran: drone-based computer vision, thermal and carbon monoxide sensing for early wildfire detection.">
+<style>
+  :root { --ink:#1b1b1b; --muted:#5b5b5b; --rule:#d9d6cf; --accent:#8a2a0f; --bg:#fdfcf9; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink);
+         font:18px/1.65 Georgia, "Times New Roman", serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 56px 22px 80px; }
+  header { border-bottom:1px solid var(--rule); padding-bottom:28px; margin-bottom:32px; }
+  .kicker { font:600 13px/1 system-ui, sans-serif; letter-spacing:.08em; text-transform:uppercase; color:var(--accent); margin:0 0 14px; }
+  h1 { font-size:34px; line-height:1.2; margin:0 0 18px; font-weight:700; }
+  .meta { color:var(--muted); font-size:16px; margin:2px 0; }
+  .meta strong { color:var(--ink); font-weight:600; }
+  .buttons { display:flex; flex-wrap:wrap; gap:10px; margin-top:24px; font-family:system-ui, sans-serif; }
+  .btn { display:inline-block; padding:10px 16px; border:1px solid var(--ink); border-radius:6px;
+         color:var(--ink); text-decoration:none; font-size:15px; font-weight:600; }
+  .btn.primary { background:var(--ink); color:#fff; }
+  .btn:hover { border-color:var(--accent); color:var(--accent); }
+  .btn.primary:hover { background:var(--accent); color:#fff; }
+  h2 { font-size:22px; margin:40px 0 12px; }
+  p { margin:0 0 14px; }
+  .note { background:#f4f1ea; border-left:3px solid var(--accent); padding:16px 18px; border-radius:2px; font-size:17px; }
+  .note p:last-child { margin-bottom:0; }
+  blockquote { margin:0; padding-left:18px; border-left:2px solid var(--rule); color:#333; }
+  ul { padding-left:22px; margin:0 0 14px; }
+  li { margin-bottom:8px; }
+  .claim { font-size:16.5px; }
+  .claim ul { list-style:none; padding-left:18px; }
+  .ref { font:14px/1.5 system-ui, sans-serif; color:var(--muted); }
+  iframe { width:100%; height:820px; border:1px solid var(--rule); border-radius:4px; background:#fff; }
+  footer { margin-top:48px; padding-top:20px; border-top:1px solid var(--rule); font:14px/1.6 system-ui, sans-serif; color:var(--muted); }
+  a { color:var(--accent); }
+  @media (max-width:560px){ h1{font-size:27px;} body{font-size:17px;} iframe{height:560px;} }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <p class="kicker">U.S. Provisional Patent Application</p>
+    <h1>Computer Vision and Artificial Intelligence Wildfire Detection System</h1>
+    <p class="meta"><strong>Author:</strong> Avinash Sri-Kumeran</p>
+    <p class="meta"><strong>U.S. Provisional Patent Application No. 63/538,870</strong></p>
+    <p class="meta">Docket SRIKUMERAN.AVINASH-LZ.001PP</p>
+    <p class="meta">Written in 2023 · High School Junior Year</p>
+    <div class="buttons">
+      <a class="btn primary" href="provisional-patent-63-538-870.pdf">Open Full PDF (8 pages)</a>
+      <a class="btn" href="https://avisrikumeran.com">Portfolio</a>
+      <a class="btn" href="https://github.com/AviSrikumeran">GitHub</a>
+    </div>
+  </header>
+
+  <section class="note" aria-label="Context note">
+    <p><strong>Context.</strong> I wrote this provisional patent in 2023, during my junior year of high school, as an early exploration of how computer vision and AI could be used to detect wildfires. It was written before AI tools were mainstream.</p>
+    <p>I am sharing it openly as an early, high-school-era concept, not as a production system or a built product.</p>
+  </section>
+
+  <h2>Abstract</h2>
+  <blockquote>
+    <p>A computer vision and AI-enhanced wildfire detection system that is configured to use a real-time data feed for early detection of wildfires is disclosed. The computer vision and AI-enhanced wildfire detection system combines several technologies to provide a way to detect wildfires as early as possible and over a large scale area.</p>
+  </blockquote>
+
+  <h2>System Overview</h2>
+  <p>The application describes a system that combines the following elements for large-scale, early wildfire detection:</p>
+  <ul>
+    <li><strong>Aerial drones</strong> that surveil large forest areas, either by remote operation or on a programmed flight path for periodic patrols of designated areas.</li>
+    <li><strong>360° HD computer vision cameras</strong> mounted on the drones to scan for sparks, including small ones in a large forest.</li>
+    <li><strong>Thermal and carbon monoxide (CO) IoT sensors</strong> that provide additional data points to detect the size of a spark, fire or smoke.</li>
+    <li><strong>Early Detection Wildfire (EDWF) gateway</strong>, a computing device that receives the drone data wirelessly and decides whether to call emergency services (&ldquo;911&rdquo;).</li>
+    <li><strong>Predictive algorithm</strong>, described as a recurrent neural network (RNN) that is continually retrained, run on the EDWF gateway to estimate the damage a fire will cause and the resources needed, such as fire trucks, firefighters, ambulances and medical staff.</li>
+  </ul>
+  <p>The background section cites roughly $1.2 billion in California wildfire damage in 2022 as motivation for detecting fires early, before they grow.</p>
+
+  <h2>Claim 1</h2>
+  <div class="claim">
+    <blockquote>
+      <p>A computer vision and AI-enhanced wildfire detection system comprising:</p>
+      <ul>
+        <li>an aerial drone for surveillance of large geographical areas by flying over the large geographical area;</li>
+        <li>a high definition computer vision camera mounted to the drone and configured to scan 360 degrees to find sparks;</li>
+        <li>a plurality of sensors comprising a thermal sensor and a carbon monoxide sensor used for additional data points to detect the size of the spark/fire/smoke;</li>
+        <li>an early detection wild fire (EDWF) gateway device comprising a computing device and configured to determine whether to call emergency services (&ldquo;911&rdquo;), analyze data to predict the amount of damage the spark is going to cause, and make other predictions such as the number of fire mitigation resources needed; and</li>
+        <li>a wireless communication device on the drone that is configured to wirelessly connect to the EDWF gateway to transmit data.</li>
+      </ul>
+    </blockquote>
+  </div>
+
+  <h2>Full Document</h2>
+  <iframe src="provisional-patent-63-538-870.pdf" title="Provisional Patent Application 63/538,870 (PDF)"></iframe>
+  <p class="ref">If the PDF does not display in your browser, <a href="provisional-patent-63-538-870.pdf">open or download it directly</a>.</p>
+
+  <footer>
+    A provisional patent application is a preliminary filing and is not an issued patent. This page is shared for portfolio and educational purposes.
+    <br><a href="https://avisrikumeran.com">avisrikumeran.com</a> · <a href="https://github.com/AviSrikumeran">github.com/AviSrikumeran</a>
+  </footer>
+</main>
+</body>
+</html>
